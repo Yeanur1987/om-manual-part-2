@@ -1,0 +1,788 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="bn" xml:lang="bn"><head>
+
+<meta charset="utf-8">
+<meta name="generator" content="quarto-1.10.18">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+
+
+<title>ওএন্ডএম ম্যানুয়্যাল, দ্বিতীয় খণ্ড</title>
+<style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
+span.smallcaps{font-variant: small-caps;}
+div.columns{display: flex; gap: 1.5em;}
+div.column{flex: auto;}
+@media screen {
+div.columns{gap: min(4vw, 1.5em);}
+div.column{overflow-x: auto;}
+}
+div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+ul.task-list{list-style: none;}
+ul.task-list li input[type="checkbox"] {
+  width: 0.8em;
+  margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
+  vertical-align: middle;
+}
+</style>
+
+
+<script src="site_libs/quarto-nav/quarto-nav.js"></script>
+<script src="site_libs/quarto-nav/headroom.min.js"></script>
+<script src="site_libs/clipboard/clipboard.min.js"></script>
+<script src="site_libs/quarto-search/autocomplete.umd.js"></script>
+<script src="site_libs/quarto-search/fuse.min.js"></script>
+<script src="site_libs/quarto-search/quarto-search.js"></script>
+<meta name="quarto:offset" content="./">
+<link href="./chapter-01.html" rel="next">
+<script src="site_libs/quarto-html/quarto.js" type="module"></script>
+<script src="site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
+<script src="site_libs/quarto-html/popper.min.js"></script>
+<script src="site_libs/quarto-html/tippy.umd.min.js"></script>
+<script src="site_libs/quarto-html/anchor.min.js"></script>
+<link href="site_libs/quarto-html/tippy.css" rel="stylesheet">
+<link href="site_libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<script src="site_libs/bootstrap/bootstrap.min.js"></script>
+<link href="site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
+<link href="site_libs/bootstrap/bootstrap-82dcb0b65c65d1eaddf2ddb6217f31b1.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<script id="quarto-search-options" type="application/json">{
+  "location": "sidebar",
+  "copy-button": false,
+  "collapse-after": 3,
+  "panel-placement": "start",
+  "type": "textbox",
+  "limit": 50,
+  "keyboard-shortcut": [
+    "f",
+    "/",
+    "s"
+  ],
+  "show-item-context": false,
+  "language": {
+    "search-no-results-text": "No results",
+    "search-matching-documents-text": "matching documents",
+    "search-copy-link-title": "Copy link to search",
+    "search-hide-matches-text": "Hide additional matches",
+    "search-more-match-text": "more match in this document",
+    "search-more-matches-text": "more matches in this document",
+    "search-clear-button-title": "Clear",
+    "search-text-placeholder": "",
+    "search-detached-cancel-button-title": "Cancel",
+    "search-submit-button-title": "Submit",
+    "search-label": "Search"
+  }
+}</script>
+
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="nav-sidebar docked quarto-light">
+
+<div id="quarto-search-results"></div>
+  <header id="quarto-header" class="headroom fixed-top">
+  <nav class="quarto-secondary-nav">
+    <div class="container-fluid d-flex">
+      <button type="button" class="quarto-btn-toggle btn" data-bs-toggle="collapse" role="button" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">
+        <i class="bi bi-layout-text-sidebar-reverse"></i>
+      </button>
+        <nav class="quarto-page-breadcrumbs" aria-label="breadcrumb"><ol class="breadcrumb"><li class="breadcrumb-item"><a href="./index.html">সূচিপত্র</a></li></ol></nav>
+        <a class="flex-grow-1" role="navigation" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item" aria-controls="quarto-sidebar" aria-expanded="false" aria-label="Toggle sidebar navigation" onclick="if (window.quartoToggleHeadroom) { window.quartoToggleHeadroom(); }">      
+        </a>
+      <button type="button" class="btn quarto-search-button" aria-label="Search" onclick="window.quartoOpenSearch();">
+        <i class="bi bi-search"></i>
+      </button>
+    </div>
+  </nav>
+</header>
+<!-- content -->
+<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-article">
+<!-- sidebar -->
+  <nav id="quarto-sidebar" class="sidebar collapse collapse-horizontal quarto-sidebar-collapse-item sidebar-navigation docked overflow-auto">
+    <div class="pt-lg-2 mt-2 text-left sidebar-header">
+    <div class="sidebar-title mb-0 py-0">
+      <a href="./">ওএন্ডএম ম্যানুয়্যাল, দ্বিতীয় খণ্ড</a> 
+    </div>
+      </div>
+        <div class="mt-2 flex-shrink-0 align-items-center">
+        <div class="sidebar-search">
+        <div id="quarto-search" class="" title="Search"></div>
+        </div>
+        </div>
+    <div class="sidebar-menu-container"> 
+    <ul class="list-unstyled mt-1">
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./index.html" class="sidebar-item-text sidebar-link active">
+ <span class="menu-text">সূচিপত্র</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-01.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">১ম অধ্যায় — সংগঠন ও ব্যবস্থাপনা অনুবিভাগের কর্মকান্ডের ভিত্তি ও কর্মপরিধি</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-02.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">২য় অধ্যায় — পদ সৃজন, পদ সংরক্ষণ, পদ স্থায়ীকরণ ও পদ বিলুপ্তকরণ</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-03.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">৩য় অধ্যায় — পদবি/পদনাম পরিবর্তন এবং পদমর্যাদা/বেতনস্কেল উন্নীতকরণ</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-04.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">৪র্থ অধ্যায় — যানবাহন ও অফিস সরঞ্জামাদি টিওএন্ডইভুক্তকরণ</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-05.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">৫ম অধ্যায় — সাংগঠনিক কাঠামো হালনাগাদকরণ/অনুমোদন</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-06.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">৬ষ্ঠ অধ্যায় — উদ্বৃত্ত কর্মচারী</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-07.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">৭ম অধ্যায় — শূন্য পদ পূরণে ছাড়পত্র প্রদান</span></a>
+  </div>
+</li>
+        <li class="sidebar-item">
+  <div class="sidebar-item-container"> 
+  <a href="./chapter-08.html" class="sidebar-item-text sidebar-link">
+ <span class="menu-text">৮ম অধ্যায় — বিবিধ</span></a>
+  </div>
+</li>
+    </ul>
+    </div>
+</nav>
+<div id="quarto-sidebar-glass" class="quarto-sidebar-collapse-item" data-bs-toggle="collapse" data-bs-target=".quarto-sidebar-collapse-item"></div>
+<!-- margin-sidebar -->
+    <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
+        <nav id="TOC" role="doc-toc" class="toc-active">
+    <h2 id="toc-title">এই পৃষ্ঠায়</h2>
+   
+  <ul>
+  <li><a href="#সচপতর" id="toc-সচপতর" class="nav-link active" data-scroll-target="#সচপতর">সূচিপত্র</a></li>
+  </ul>
+</nav>
+    </div>
+<!-- main -->
+<main class="content" id="quarto-document-content">
+
+<header id="title-block-header" class="quarto-title-block default">
+<div class="quarto-title">
+<h1 class="title">ওএন্ডএম ম্যানুয়্যাল, দ্বিতীয় খণ্ড</h1>
+<p class="subtitle lead">পঞ্চম সংস্করণ · আগস্ট ২০২৬</p>
+</div>
+
+
+
+<div class="quarto-title-meta">
+
+    
+  
+    
+  </div>
+  
+
+
+</header>
+
+
+<section id="সচপতর" class="level1 unnumbered">
+<h1 class="unnumbered">সূচিপত্র</h1>
+<p><a href="downloads/table-of-contents.docx" download="">মূল সূচিপত্র ডাউনলোড করুন (Word)</a></p>
+<details class="chapter-contents">
+<summary>
+১ম অধ্যায় — সংগঠন ও ব্যবস্থাপনা অনুবিভাগের কর্মকান্ডের ভিত্তি ও কর্মপরিধি
+</summary>
+<p><a href="./chapter-01.html">অধ্যায় পড়ুন</a> · <a href="downloads/chapter-01.docx" download="">সম্পূর্ণ অধ্যায় (Word)</a></p>
+<ul>
+<li><a href="chapter-01.html#sec-01-01">১.১ সংগঠন ও ব্যবস্থাপনা অনুবিভাগের ভিত্তি ও কর্মপরিধি</a></li>
+<li><a href="chapter-01.html#sec-01-02">১.২ মন্ত্রণালয়/বিভাগ গঠন/পুনর্গঠন, নাম পরিবর্তন এবং কার্যতালিকা সংশোধন</a></li>
+</ul>
+</details>
+<details class="chapter-contents">
+<summary>
+২য় অধ্যায় — পদ সৃজন, পদ সংরক্ষণ, পদ স্থায়ীকরণ ও পদ বিলুপ্তকরণ
+</summary>
+<p><a href="./chapter-02.html">অধ্যায় পড়ুন</a> · <a href="downloads/chapter-02.docx" download="">সম্পূর্ণ অধ্যায় (Word)</a></p>
+<ul>
+<li><a href="chapter-02.html#section-02-01">২.১ সাময়িকভাবে বরখাস্তকৃত শূন্যপদ পূরণ</a></li>
+<li><a href="chapter-02.html#section-02-02">২.২ পদ সৃষ্টিতে (অস্থায়ী এবং ওএসডি পদসহ) প্রশাসনিক মন্ত্রণালয়ের উপর আরোপিত নিষেধাজ্ঞা</a></li>
+<li><a href="chapter-02.html#section-02-03">২.৩ নতুন উপজেলা, থানা এবং তদন্তকেন্দ্র স্থাপনের নীতিমালা সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-04">২.৪ ইউনিয়ন, উপজেলা, জেলা ও বিভাগীয় পর্যায়ের প্রতিটি ১০, ২০, ৩১, ৫০, ১০০, ১৫০, ২০০, ২৫০, ৫০০ শয্যাবিশিষ্ট জেনারেল হাসপাতালের জন্য জনবলের Standard Set up সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-05">২.৫ এক উপজেলা হইতে অন্য উপজেলায় ইউনিয়ন/ওয়ার্ড সংযোজন এবং বিদ্যমান/নবসৃষ্ট সিটি কর্পোরেশনে অন্তর্ভুক্ত এলাকা ব্যতীত অবশিষ্ট এলাকা নিয়ে উপজেলা পুনর্গঠন সংক্রান্ত নীতিমালা</a></li>
+<li><a href="chapter-02.html#section-02-06">২.৬ উন্নয়ন প্রকল্প এবং রাজস্বখাতে নিয়োগের জন্য নিয়োগবিধি (Recruitment Rules) প্রযোজ্য সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-07">২.৭ সমাপ্ত উন্নয়ন প্রকল্প রাজস্ব বাজেটে স্থানান্তর এবং প্রয়োজনীয় অর্থ বরাদ্দ</a></li>
+<li><a href="chapter-02.html#section-02-08">২.৮ ২৪-০১-১৯৮২ তারিখের পরে এডহক ভিত্তিতে রাজস্বখাতের কোনো পদে এবং ঐ তারিখের আগে উন্নয়ন প্রকল্পে নিয়োগপ্রাপ্ত কিন্তু ২৪-০১-১৯৮২ তারিখের পরে রাজস্বখাতে স্থানান্তরিত পদে এডহক ভিত্তিতে নিয়োগ প্রাপ্তদের নিয়োগ নিয়মিতকরণের পদ্ধতি</a></li>
+<li><a href="chapter-02.html#section-02-09">২.৯ সমাপ্ত উন্নয়ন প্রকল্পের পদসমূহ রাজস্ব বাজেটে স্থানান্তর এবং প্রয়োজনীয় অর্থ বরাদ্দ সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-10">২.১০ সমাপ্ত উন্নয়ন প্রকল্প রাজস্ব বাজেটে স্থানান্তর এবং রাজস্বখাতে পদ সৃষ্টি ও যানবাহন/অফিস সরঞ্জামাদির প্রাধিকার ইত্যাদি প্রস্তাব সংগঠন ও ব্যবস্থাপনা অনুবিভাগে প্রেরণের পদ্ধতি</a></li>
+<li><a href="chapter-02.html#section-02-11">২.১১ রাজস্বখাতে নতুন পদসৃষ্টি/অস্থায়ীভাবে সৃষ্ট পদ সংরক্ষণ/ সমাপ্ত উন্নয়ন প্রকল্পের পদ রাজস্বখাতে স্থানান্তর প্রসঙ্গে</a></li>
+<li><a href="chapter-02.html#section-02-12">২.১২ রাজস্বখাতে নিয়োজিত কর্মকর্তা/কর্মচারীকে উন্নয়ন প্রকল্পে সৃষ্ট পদের বিপরীতে পদোন্নতি এবং উন্নয়ন প্রকল্প হইতে রাজস্বখাতে বদলি/পদোন্নতি প্রদান সম্পর্কে</a></li>
+<li><a href="chapter-02.html#section-02-13">২.১৩ উন্নয়ন প্রকল্পসমূহ প্রণয়ন, প্রক্রিয়াকরণ ও অনুমোদন ত্বরান্বিত করণার্থে কতিপয় অন্তবর্তীকালীন ব্যবস্থা</a></li>
+<li><a href="chapter-02.html#section-02-14">২.১৪ উন্নয়ন প্রকল্পের পদধারীকে রাজস্বখাতভুক্ত পদে এবং রাজস্বখাতভুক্ত পদধারীকে উন্নয়ন প্রকল্পের পদে নিয়োগ/ পোস্টিং/ পদোন্নতি প্রদান সম্পর্কিত</a></li>
+<li><a href="chapter-02.html#section-02-15">২.১৫ উন্নয়ন প্রকল্পের পদধারীকে রাজস্বখাতভুক্ত পদে এবং রাজস্বখাতভুক্ত পদধারীকে উন্নয়ন প্রকল্পের পদে নিয়োগ/ পোস্টিং/পদোন্নতি প্রদান সম্পর্কিত</a></li>
+<li><a href="chapter-02.html#section-02-16">২.১৬ ২৪-১-১৯৮২ তারিখের পরে এডহক ভিত্তিতে রাজস্বখাতের কোনো পদে এবং ঐ তারিখের আগে বা পরে উন্নয়ন প্রকল্পে নিয়োগপ্রাপ্ত কিন্তু ২৪-১-১৯৮২ ইং তারিখের পরে রাজস্বখাতে স্থানান্তরিত পদে এডহক ভিত্তিতে নিয়োগপ্রাপ্তদের চাকুরি নিয়মিতকরণের পদ্ধতি</a></li>
+<li><a href="chapter-02.html#section-02-17">২.১৭ উন্নয়ন প্রকল্পের জনবল নিয়োগ ও বেতন-ভাতাদি নির্ধারণের পদ্ধতি সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-18">২.১৮ উন্নয়ন প্রকল্পের জনবল নিয়োগ ও বেতন-ভাতাদি নির্ধারণের নীতিমালা সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-19">২.১৯ উন্নয়ন প্রকল্পের আওতায় লোকবল নিয়োগ ও বেতন প্রদান প্রসংগে</a></li>
+<li><a href="chapter-02.html#section-02-20">২.২০ ১৯৯৭ সালের পূর্বে শুরু হওয়া প্রকল্পের জনবল রাজস্বখাতে স্থানান্তর বিষয়ে সচিব কমিটি গঠন</a></li>
+<li><a href="chapter-02.html#section-02-21">২.২১ প্রকল্পের পদ/জনবল নির্ধারণ সংক্রান্ত কমিটি গঠন</a></li>
+<li><a href="chapter-02.html#section-02-22">২.২২ প্রকল্পের পদ স্থানান্তরের প্রস্তাব উপস্থাপন সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-23">২.২৩ অস্থায়ীভাবে রাজস্বখাতে পদ সৃজনের প্রস্তাব প্রেরণ প্রসঙ্গে</a></li>
+<li><a href="chapter-02.html#section-02-24">২.২৪ সমাপ্ত উন্নয়ন প্রকল্প হতে রাজস্ব বাজেটে স্থানান্তরিত পদে পদধারীদের নিয়মিতকরণ ও জ্যেষ্ঠতা নির্ধারণ বিধিমালা, ২০০৫</a></li>
+<li><a href="chapter-02.html#section-02-25">২.২৫ সমাপ্ত উন্নয়ন প্রকল্প হতে রাজস্ব বাজেটে স্থানান্তরিত পদে নিয়োগের ক্ষেত্রে বয়স শিথিলকরণ বিধিমালা, ২০০৫</a></li>
+<li><a href="chapter-02.html#section-02-26">২.২৬ প্রাথমিক ও গণশিক্ষা মন্ত্রণালয়ের উন্নয়ন প্রকল্পে নিয়োগপ্রাপ্ত কর্মকর্তা ও কর্মচারীদের রাজস্ব বাজেটের পদের নিয়মিতকরণ ও জ্যেষ্ঠতা নির্ধারণ বিধিমালা, ২০০৫</a></li>
+<li><a href="chapter-02.html#section-02-27">২.২৭ অস্থায়ীভাবে রাজস্বখাতে স্থানান্তরিত/সৃজনকৃত পদ স্থায়ীকরণের পূর্বে নিয়োগবিধির গেজেট বিজ্ঞপ্তির আবশ্যকতা প্রসঙ্গে</a></li>
+<li><a href="chapter-02.html#section-02-28">২.২৮ কৃষি মন্ত্রণালয়ের আওতাধীন উন্নয়ন প্রকল্প হতে রাজস্ব বাজেটে সৃষ্ট কারিগরি পদের পদধারীদের নিয়োগ/ নিয়মিতকরণ ও জ্যেষ্ঠতা নির্ধারণ (বিশেষ বিধান) বিধিমালা, ২০০৫</a></li>
+<li><a href="chapter-02.html#section-02-29-a">২.২৯ সচিব কমিটির স্থলাভিষিক্ত কমিটি গঠন সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-29-b">২.২৯ উন্নয়ন প্রকল্প সমাপ্তির পর অত্যাবশ্যকীয় পদ রাজস্ব বাজেটে স্থানান্তর</a></li>
+<li><a href="chapter-02.html#section-02-30">২.৩০ এসআরও-২৬৩ মোতাবেক কৃষি মন্ত্রণালয়াধীন ৩০টি প্রকল্পের কারিগরি পদ অস্থায়ীভাবে রাজস্ব বাজেটে সৃজন/স্থানান্তর প্রসঙ্গে</a></li>
+<li><a href="chapter-02.html#section-02-31">২.৩১ সরকারি সম্পদ ব্যবহারে কৃচ্ছ সাধনের লক্ষ্যে কতিপয় ব্যয় হ্রাস প্রসঙ্গে</a></li>
+<li><a href="chapter-02.html#section-02-32">২.৩২ মন্ত্রণালয়/বিভাগ/অধিদপ্তর/দপ্তর/সংস্থার পদ সৃষ্টি, বিলুপ্তি ইত্যাদি বিষয় সম্পর্কিত নীতি ও পদ্ধতি</a></li>
+<li><a href="chapter-02.html#section-02-33">২.৩৩ বাস্তবায়ন পর্যায়ে উন্নয়ন প্রকল্পে জনবল নিয়োগ প্রসঙ্গে</a></li>
+<li><a href="chapter-02.html#section-02-34">২.৩৪ কন্টিনজেন্ট ও ওয়ার্কচার্জড কর্মচারীদের নিয়মিত প্রতিষ্ঠানে আনয়ন, স্থায়ী পদ/চাকুরি নিয়মিতকরণ</a></li>
+<li><a href="chapter-02.html#section-02-35">২.৩৫ কন্টিনজেন্ট ও ওয়ার্কচার্জড কর্মচারীদের অবসর গ্রহণের বয়স ও পেনশন সুবিধা সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-36">২.৩৬ কন্টিজেন্ট কর্মচারী নিয়োগের বৈধতা সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-37">২.৩৭ কাজ নাই মজুরি নাই ভিত্তিতে নিয়োজিত জনবলের সুবিধাবলি সংক্রান্ত নীতিমালা প্রসঙ্গে</a></li>
+<li><a href="chapter-02.html#section-02-38">২.৩৮ বিভিন্ন মন্ত্রণালয়/বিভাগ/অধিদপ্তর/পরিদপ্তর/দপ্তরে কর্মরত ওয়ার্কচার্জড/কন্টিনজেন্ট কর্মচারী নিয়োগ ও নিয়মিতকরণ সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-39">২.৩৯ গাড়ি ক্লিনার নিয়োগের নিষেধাজ্ঞা সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-40">২.৪০ কারিগরি প্রকল্পে উপদেষ্টা নিয়োগ</a></li>
+<li><a href="chapter-02.html#section-02-41">২.৪১ সরকারি মালিকানাধীন কোম্পানির পদ সৃজনের প্রস্তাব সচিব কমিটিতে প্রেরণ সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-42">২.৪২ পদ সৃষ্টি, স্থায়ীকরণ এবং জনবল নিয়োগ পদ্ধতি (রাজস্ব) প্রভৃতি সমজাতীয় কার্যক্রম আরও সহজতর করিবার লক্ষ্যে কমিটি গঠন সংক্রান্ত</a></li>
+<li><a href="chapter-02.html#section-02-43">২.৪৩ সরকারি/স্বায়ত্বশাসিত/আধা-স্বায়ত্বশাসিত এবং বিভিন্ন কর্পোরেশন ও দপ্তরে সরাসরি নিয়োগের ক্ষেত্রে জেলার সর্বশেষ জনসংখ্যার ভিত্তিতে জেলাওয়ারি পদ বিতরণের শতকরা হার নির্ধারণ</a></li>
+<li><a href="chapter-02.html#section-02-44">২.৪৪ শিল্প মন্ত্রণালয়ের মামলার সংখ্যা বিবেচনা করে প্রমিত পদ-বিন্যাসে শিল্প মন্ত্রণালয়ের আইন অধিশাখাকে ছোট ক্যাটাগরি হতে সংশোধন করে মধ্যম ক্যাটাগরিতে অন্তর্ভুক্তি সম্পর্কিত</a></li>
+<li><a href="chapter-02.html#section-02-45">২.৪৫ মন্ত্রিপরিষদ বিভাগের আই.সি.টি সংক্রান্ত অধিশাখাকে বিশেষ ক্যাটাগরিতে এবং কৃষি মন্ত্রণালয়ের আইন শাখাকে ছোট ক্যাটাগরি হতে পরিবর্তনপূর্বক বড় ক্যাটাগরিতে অন্তর্ভুক্তকরণ</a></li>
+<li><a href="chapter-02.html#section-02-46">২.৪৬ মন্ত্রিপরিষদ বিভাগের আইন শাখাকে প্রমিত পদ-বিন্যাসে (Standard Set-up) ছোট ক্যাটাগরি হতে পরিবর্তনপূর্বক বড় ক্যাটাগরিতে অন্তর্ভুক্তকরণ</a></li>
+<li><a href="chapter-02.html#section-02-47">২.৪৭ তথ্য ও যোগাযোগ প্রযুক্তি বিভাগের আইসিটি সংক্রান্ত অধিশাখাকে মধ্যম ক্যাটেগরি হতে বিশেষ ক্যাটেগরিতে অন্তর্ভুক্তকরণ</a></li>
+<li><a href="chapter-02.html#section-02-48">২.৪৮ বাংলাদেশ সরকারী কর্ম কমিশন সচিবালয়ের আইসিটি সেল ক্যাটেগরি বহির্ভূতকরণ</a></li>
+<li><a href="chapter-02.html#section-02-49">২.৪৯ প্রধানমন্ত্রীর কার্যালয়ের আইসিটি সেলকে বড় ক্যাটেগরি হতে পরিবর্তন করে ৩০টি পদ সম্বলিত ক্যাটেগরি বহির্ভূতকরণ</a></li>
+</ul>
+</details>
+<details class="chapter-contents">
+<summary>
+৩য় অধ্যায় — পদবি/পদনাম পরিবর্তন এবং পদমর্যাদা/বেতনস্কেল উন্নীতকরণ
+</summary>
+<p><a href="./chapter-03.html">অধ্যায় পড়ুন</a> · <a href="downloads/chapter-03.docx" download="">সম্পূর্ণ অধ্যায় (Word)</a></p>
+<ul>
+<li><a href="chapter-03.html#section-03-01">৩.১ বিসিএস ক্যাডারের ৭ম গ্রেডভুক্ত পদকে ৬ষ্ঠ গ্রেডে উন্নীতকরণ সংক্রান্ত</a></li>
+<li><a href="chapter-03.html#section-03-02">৩.২ বিসিএস ক্যাডারের ৭ম গ্রেডভুক্ত পদকে ৬ষ্ঠ গ্রেডে উন্নীতকরণে অর্থ বিভাগের সম্মতি সংক্রান্ত</a></li>
+</ul>
+</details>
+<details class="chapter-contents">
+<summary>
+৪র্থ অধ্যায় — যানবাহন ও অফিস সরঞ্জামাদি টিওএন্ডইভুক্তকরণ
+</summary>
+<p><a href="./chapter-04.html">অধ্যায় পড়ুন</a> · <a href="downloads/chapter-04.docx" download="">সম্পূর্ণ অধ্যায় (Word)</a></p>
+<ul>
+<li><a href="chapter-04.html#section-04-01">৪.১ প্রকল্পের যানবাহন ক্রয়, ব্যবহার ও নিষ্পত্তি করার প্রক্রিয়া</a></li>
+<li><a href="chapter-04.html#section-04-02">৪.২ সার্বক্ষণিক যানবাহন ব্যবহারে প্রাধিকার অর্পণ</a></li>
+<li><a href="chapter-04.html#section-04-03">৪.৩ সহকারী সচিব/উপসচিবগণের যাতায়াতের জন্য মাইক্রোবাসের ব্যবস্থাকরণ সংক্রান্ত</a></li>
+<li><a href="chapter-04.html#section-04-04">৪.৪ রাজস্ব বাজেটের আওতায় বাস্তবায়নযোগ্য উন্নয়ন কর্মসূচিসমূহের জনবল, যানবাহন ও অফিস সরঞ্জাম এবং পরামর্শক নিয়োগের প্রস্তাব যাচাই সংক্রান্ত আন্তঃমন্ত্রণালয় কমিটি পুনর্গঠন প্রসঙ্গে</a></li>
+<li><a href="chapter-04.html#section-04-05">৪.৫ সরকারি টেলিফোন, সেলুলার, ফ্যাক্স ও ইন্টারনেট নীতিমালা, ২০১৮</a></li>
+<li><a href="chapter-04.html#section-04-06">৪.৬ টিওএন্ডই-তে অন্তর্ভুক্ত হওয়ার আগে সিসি টিভির জন্য জনপ্রশাসন মন্ত্রণালয়ের সম্মতি সংক্রান্ত</a></li>
+</ul>
+</details>
+<details class="chapter-contents">
+<summary>
+৫ম অধ্যায় — সাংগঠনিক কাঠামো হালনাগাদকরণ/অনুমোদন
+</summary>
+<p><a href="./chapter-05.html">অধ্যায় পড়ুন</a> · <a href="downloads/chapter-05.docx" download="">সম্পূর্ণ অধ্যায় (Word)</a></p>
+<ul>
+<li><a href="chapter-05.html#section-05-01">৫.১ সামরিক আইন কমিটি কর্তৃক দপ্তর/পরিদপ্তর সমূহের পুনর্বিন্যাস সংক্রান্ত প্রতিবেদন</a></li>
+<li><a href="chapter-05.html#section-05-02">৫.২ সাংগঠনিক কাঠামো সংশোধন/পরিবর্তন</a></li>
+<li><a href="chapter-05.html#section-05-03">৫.৩ মন্ত্রণালয়/বিভাগ, দপ্তর/পরিদপ্তর/অধস্তন অফিস এবং বিধিবদ্ধ সংস্থা (স্বায়ত্তশাসিত/আধা-স্বায়ত্তশাসিত সংস্থা)/ অনুরূপ সংস্থাসমূহের সাংগঠনিক কাঠামো :ক) সাংগঠনিক কাঠামো সংক্রান্ত বিষয়খ) ওএসডি/সুপারনিউমারারি পদ সংক্রান্ত বিষয়</a></li>
+<li><a href="chapter-05.html#section-05-04">৫.৪ মন্ত্রণালয়/ বিভাগ/ স্বশাসিত সংস্থা/ কর্পোরেশনকে টিওএন্ডই বিষয়ে প্রশাসনিক ক্ষমতা প্রদান</a></li>
+<li><a href="chapter-05.html#section-05-05">৫.৫ মন্ত্রণালয়/বিভাগ এবং অধিদপ্তর/দপ্তর/সংস্থার সাংগঠনিক কাঠামো হালনাগাদকরণ সংক্রান্ত কমিটি গঠন</a></li>
+</ul>
+</details>
+<details class="chapter-contents">
+<summary>
+৬ষ্ঠ অধ্যায় — উদ্বৃত্ত কর্মচারী
+</summary>
+<p><a href="./chapter-06.html">অধ্যায় পড়ুন</a> · <a href="downloads/chapter-06.docx" download="">সম্পূর্ণ অধ্যায় (Word)</a></p>
+<ul>
+<li><a href="chapter-06.html#section-06-01">৬.১ No ED(R-II)S-59/77-25(500); Date : 20th March 1979</a></li>
+<li><a href="chapter-06.html#section-06-02">৬.২ No.MF/R-1/3p-1/78/73 ; Date : 24th April, 1979</a></li>
+<li><a href="chapter-06.html#section-06-03">৬.৩ Notification S.R.O.409-L/80/ED/SP-II(M)-107/78; The Mujibnagar Employees (Conditions of Service) Rules, 1980; Date : 29th November 1980</a></li>
+<li><a href="chapter-06.html#section-06-04">৬.৪ জেলা, মহকুমা ও উপজেলার উদ্বৃত্ত কর্মচারীদের সমন্বয়/ আত্তীকরণ সংক্রান্ত</a></li>
+<li><a href="chapter-06.html#section-06-05">৬.৫ উদ্বৃত্ত/চাকুরিচ্যুত/মুজিবনগর কর্মকর্তা/কর্মচারীদের আত্তীকরণ/ নিয়োগ সংক্রান্ত</a></li>
+</ul>
+</details>
+<details class="chapter-contents">
+<summary>
+৭ম অধ্যায় — শূন্য পদ পূরণে ছাড়পত্র প্রদান
+</summary>
+<p><a href="./chapter-07.html">অধ্যায় পড়ুন</a> · <a href="downloads/chapter-07.docx" download="">সম্পূর্ণ অধ্যায় (Word)</a></p>
+<ul>
+<li><a href="chapter-07.html#section-07-01">৭.১ পদ পূরণ (নিয়োগ)-এর ক্ষেত্রে জনপ্রশাসন মন্ত্রণালয়ের অনাপত্তি/ছাড়পত্র গ্রহণের বাধ্যবাধকতা</a></li>
+<li><a href="chapter-07.html#section-07-02">৭.২ শূন্যপদ পূরণের জন্য ঘটনা উত্তর অনুমোদন/ভূতাপেক্ষ ছাড়পত্র প্রদান সংক্রান্ত</a></li>
+<li><a href="chapter-07.html#section-07-03">৭.৩ মন্ত্রণালয়/বিভাগ এবং ইহার অধীনস্থ দপ্তরসমূহের শূন্যপদ পূরণের পূর্বে ছাড়পত্র গ্রহণ প্রসংগে</a></li>
+<li><a href="chapter-07.html#section-07-04">৭.৪ রাজস্বখাতভুক্ত পদে সরাসরি নিয়োগের নিমিত্তে ছাড়পত্রের বৈধতার মেয়াদ নির্ধারণ সংক্রান্ত।</a></li>
+<li><a href="chapter-07.html#section-07-05">৭.৫ শূন্যপদ পূরণের নিমিত্তে জনপ্রশাসন মন্ত্রণালয়ের ছাড়পত্র গ্রহণ সংক্রান্ত</a></li>
+<li><a href="chapter-07.html#section-07-06">৭.৬ বিভিন্ন মন্ত্রণালয়/কার্যালয়/বিভাগের এবং তাঁদের অধীনস্থ দপ্তরসমূহের কারিগরি পদসমূহ শূন্য হইলে তাহা পূরণ করার পূর্বে ছাড়পত্র গ্রহণ সংক্রান্ত</a></li>
+<li><a href="chapter-07.html#section-07-07">৭.৭ বিভিন্ন মন্ত্রণালয়/ বিভাগ/ সংস্থা/ অধিদপ্তরের রাজস্বখাতে শূন্যপদে লোক নিয়োগ সংক্রান্ত</a></li>
+<li><a href="chapter-07.html#section-07-08">৭.৮ জনপ্রশাসন মন্ত্রণালয়ের ০৮/০১/২০০৪ তারিখের স্মারক নং-সম(এসপি)-৫২/২০০১-১৫(১২০)-এর জারিকৃত পরিপত্রের ২নং অনুচ্ছেদ-এর সংশোধন</a></li>
+<li><a href="chapter-07.html#section-07-09">৭.৯ সকল মন্ত্রণালয়/বিভাগ এবং তাদের অধীনস্থ সকল দপ্তর ও সংস্থায় সরাসরি নিয়োগযোগ্য সকল শূন্যপদে নিয়োগের স্থগিতাদেশ</a></li>
+<li><a href="chapter-07.html#section-07-10">৭.১০ Rules of Business ও অপরাপর সরকারি বিধি-বিধান অনুযায়ী সকল মন্ত্রণালয়/বিভাগ এবং তাদের অধীনস্থ সকল দপ্তর ও সংস্থায় সরাসরি নিয়োগযোগ্য শূন্যপদ পূরণ সংক্রান্ত</a></li>
+<li><a href="chapter-07.html#section-07-11">৭.১১ মন্ত্রণালয়/বিভাগ ও তার অধীনস্থ দপ্তর, অধিদপ্তর, পরিদপ্তর ও স্বায়ত্বশাসিত সংস্থাসমূহের শূন্যপদ পূরণে ছাড়পত্র গ্রহণ সংক্রান্ত</a></li>
+<li><a href="chapter-07.html#section-07-12">৭.১২ প্রতিরক্ষা মন্ত্রণালয়ের অধীনস্থ সশস্ত্র বাহিনী এবং আন্তঃবাহিনীর সংস্থাসমূহের বেসামরিক শূন্যপদে সরাসরি নিয়োগে ছাড়পত্র গ্রহণের বাধ্যবাধকতা হতে অব্যাহতি সংক্রান্ত</a></li>
+<li><a href="chapter-07.html#section-07-13">৭.১৩ নির্বাচন কমিশন সচিবালয় ও এর অধীনস্থ মাঠ পর্যায়ের দপ্তরসমূহের সকল স্থায়ী শূন্যপদ পূরণে ছাড়পত্র গ্রহণের বাধ্যবাধকতা হতে অব্যাহতি সংক্রান্ত</a></li>
+<li><a href="chapter-07.html#section-07-14">৭.১৪ বিভিন্ন মন্ত্রণালয়/ বিভাগ/ অধিদপ্তর/ সংস্থা/কার্যালয়ের শূন্যপদ পূরণ</a></li>
+<li><a href="chapter-07.html#section-07-15">৭.১৫ দুর্নীতি দমন কমিশনের জনবলের শূন্যপদ পূরণের লক্ষ্যে জনপ্রশাসন মন্ত্রণালয় হতে ছাড়পত্র গ্রহণের বাধ্যবাধকতা হতে অব্যাহতি সংক্রান্ত</a></li>
+</ul>
+</details>
+<details class="chapter-contents">
+<summary>
+৮ম অধ্যায় — বিবিধ
+</summary>
+<p><a href="./chapter-08.html">অধ্যায় পড়ুন</a> · <a href="downloads/chapter-08.docx" download="">সম্পূর্ণ অধ্যায় (Word)</a></p>
+<ul>
+<li><a href="chapter-08.html#section-08-01">৮.১ পরিবহন পুল অধিদপ্তরের অধীনে সকল ড্রাইভার এর নিয়ন্ত্রণ সংক্রান্ত</a></li>
+<li><a href="chapter-08.html#section-08-02">৮.২ আউটসোর্সিং (Outsourcing) প্রক্রিয়ায় সেবা গ্রহণ নীতিমালা, ২০১৮</a></li>
+<li><a href="chapter-08.html#section-08-03">৮.৩ কার্যবিধিমালা (Rules of Business) চূড়ান্ত হওয়ার পূর্বে অন্তর্বর্তীকালীন ব্যবস্থা</a></li>
+<li><a href="chapter-08.html#section-08-04">৮.৪ জাতীয় বেতন স্কেল ২০১৫ এবং সংশোধন/সংযোজন সংক্রান্ত আদেশসমূহ</a></li>
+<li><a href="chapter-08.html#section-08-05">৮.৫ মুজিবনগর কর্মচারী সংক্রান্ত বিষয়ে মহামান্য হাইকোর্টের রায় বাস্তবায়ন প্রসঙ্গে সলিসিটর উইং-এর মতামত অনুযায়ী মুজিবনগর কর্মচারী কিনা তা পরীক্ষা-নিরীক্ষা ও যাচাই করার নিমিত্ত কমিটি</a></li>
+<li><a href="chapter-08.html#section-08-06">৮.৬ বিলুপ্ত নিরীক্ষণ সেলের ঊদ্বৃত্ত ঘোষিত জনাব মোঃ নুরুল ইসলাম-এর চাকুরির মেয়াদ শেষ হওয়ার অবসর-উত্তর ছুটিসহ অবসরকালীন আর্থিক সুযোগ-সুবিধা প্রদান সংক্রান্ত</a></li>
+<li><a href="chapter-08.html#section-08-07">৮.৭ বিভিন্ন মন্ত্রণালয়/বিভাগ ও অধীন দপ্তরসমূহের কারিগরি পদ চিহ্নিতকরণের নিমিত্ত কমিটি গঠন</a></li>
+<li><a href="chapter-08.html#section-08-08">৮.৮ ক্যাডারের লোকবল পরিবর্তন হলে জনপ্রশাসন মন্ত্রণালয়ের মাধ্যমে ব্যবস্থা গ্রহণ সংক্রান্ত</a></li>
+<li><a href="chapter-08.html#section-08-09">৮.৯ সরকারিকৃত কলেজ শিক্ষক ও কর্মচারী আত্তীকরণ বিধিমালা, ২০১৮</a></li>
+<li><a href="chapter-08.html#section-08-10">৮.১০ ১৯৭৩, ১৯৭৭, ১৯৮৫, ১৯৯১, ১৯৯৭, ২০০৫, ২০০৯ ও ২০১৫ সনের পে-স্কেল এর তুলনামূলক চার্ট</a></li>
+</ul>
+</details>
+
+
+</section>
+
+</main> <!-- /main -->
+<script id="quarto-html-after-body" type="application/javascript">
+  window.document.addEventListener("DOMContentLoaded", function (event) {
+    const icon = "";
+    const anchorJS = new window.AnchorJS();
+    anchorJS.options = {
+      placement: 'right',
+      icon: icon
+    };
+    anchorJS.add('.anchored');
+    const isCodeAnnotation = (el) => {
+      for (const clz of el.classList) {
+        if (clz.startsWith('code-annotation-')) {                     
+          return true;
+        }
+      }
+      return false;
+    }
+    const onCopySuccess = function(e) {
+      // button target
+      const button = e.trigger;
+      // don't keep focus
+      button.blur();
+      // flash "checked"
+      button.classList.add('code-copy-button-checked');
+      var currentTitle = button.getAttribute("title");
+      button.setAttribute("title", "Copied!");
+      let tooltip;
+      if (window.bootstrap) {
+        button.setAttribute("data-bs-toggle", "tooltip");
+        button.setAttribute("data-bs-placement", "left");
+        button.setAttribute("data-bs-title", "Copied!");
+        tooltip = new bootstrap.Tooltip(button, 
+          { trigger: "manual", 
+            customClass: "code-copy-button-tooltip",
+            offset: [0, -8]});
+        tooltip.show();    
+      }
+      setTimeout(function() {
+        if (tooltip) {
+          tooltip.hide();
+          button.removeAttribute("data-bs-title");
+          button.removeAttribute("data-bs-toggle");
+          button.removeAttribute("data-bs-placement");
+        }
+        button.setAttribute("title", currentTitle);
+        button.classList.remove('code-copy-button-checked');
+      }, 1000);
+      // clear code selection
+      e.clearSelection();
+    }
+    const getTextToCopy = function(trigger) {
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
+        }
+      }
+      return codeEl.innerText;
+    }
+    const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
+      text: getTextToCopy
+    });
+    clipboard.on('success', onCopySuccess);
+    if (window.document.getElementById('quarto-embedded-source-code-modal')) {
+      const clipboardModal = new window.ClipboardJS('.code-copy-button[data-in-quarto-modal]', {
+        text: getTextToCopy,
+        container: window.document.getElementById('quarto-embedded-source-code-modal')
+      });
+      clipboardModal.on('success', onCopySuccess);
+    }
+      var localhostRegex = new RegExp(/^(?:http|https):\/\/localhost\:?[0-9]*\//);
+      var mailtoRegex = new RegExp(/^mailto:/);
+        var filterRegex = new RegExp('/' + window.location.host + '/');
+      var isInternal = (href) => {
+          return filterRegex.test(href) || localhostRegex.test(href) || mailtoRegex.test(href);
+      }
+      // Inspect non-navigation links and adorn them if external
+     var links = window.document.querySelectorAll('a[href]:not(.nav-link):not(.navbar-brand):not(.toc-action):not(.sidebar-link):not(.sidebar-item-toggle):not(.pagination-link):not(.no-external):not([aria-hidden]):not(.dropdown-item):not(.quarto-navigation-tool):not(.about-link)');
+      for (var i=0; i<links.length; i++) {
+        const link = links[i];
+        if (!isInternal(link.href)) {
+          // undo the damage that might have been done by quarto-nav.js in the case of
+          // links that we want to consider external
+          if (link.dataset.originalHref !== undefined) {
+            link.href = link.dataset.originalHref;
+          }
+        }
+      }
+    function tippyHover(el, contentFn, onTriggerFn, onUntriggerFn) {
+      const config = {
+        allowHTML: true,
+        maxWidth: 500,
+        delay: 100,
+        arrow: false,
+        appendTo: function(el) {
+            return el.parentElement;
+        },
+        interactive: true,
+        interactiveBorder: 10,
+        theme: 'quarto',
+        placement: 'bottom-start',
+      };
+      if (contentFn) {
+        config.content = contentFn;
+      }
+      if (onTriggerFn) {
+        config.onTrigger = onTriggerFn;
+      }
+      if (onUntriggerFn) {
+        config.onUntrigger = onUntriggerFn;
+      }
+      window.tippy(el, config); 
+    }
+    const noterefs = window.document.querySelectorAll('a[role="doc-noteref"]');
+    for (var i=0; i<noterefs.length; i++) {
+      const ref = noterefs[i];
+      tippyHover(ref, function() {
+        // use id or data attribute instead here
+        let href = ref.getAttribute('data-footnote-href') || ref.getAttribute('href');
+        try { href = new URL(href).hash; } catch {}
+        const id = href.replace(/^#\/?/, "");
+        const note = window.document.getElementById(id);
+        if (note) {
+          return note.innerHTML;
+        } else {
+          return "";
+        }
+      });
+    }
+    const xrefs = window.document.querySelectorAll('a.quarto-xref');
+    const processXRef = (id, note) => {
+      // Strip column container classes
+      const stripColumnClz = (el) => {
+        el.classList.remove("page-full", "page-columns");
+        if (el.children) {
+          for (const child of el.children) {
+            stripColumnClz(child);
+          }
+        }
+      }
+      stripColumnClz(note)
+      if (id === null || id.startsWith('sec-')) {
+        // Special case sections, only their first couple elements
+        const container = document.createElement("div");
+        if (note.children && note.children.length > 2) {
+          container.appendChild(note.children[0].cloneNode(true));
+          for (let i = 1; i < note.children.length; i++) {
+            const child = note.children[i];
+            if (child.tagName === "P" && child.innerText === "") {
+              continue;
+            } else {
+              container.appendChild(child.cloneNode(true));
+              break;
+            }
+          }
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(container);
+          }
+          return container.innerHTML
+        } else {
+          if (window.Quarto?.typesetMath) {
+            window.Quarto.typesetMath(note);
+          }
+          return note.innerHTML;
+        }
+      } else {
+        // Remove any anchor links if they are present
+        const anchorLink = note.querySelector('a.anchorjs-link');
+        if (anchorLink) {
+          anchorLink.remove();
+        }
+        if (window.Quarto?.typesetMath) {
+          window.Quarto.typesetMath(note);
+        }
+        if (note.classList.contains("callout")) {
+          return note.outerHTML;
+        } else {
+          return note.innerHTML;
+        }
+      }
+    }
+    for (var i=0; i<xrefs.length; i++) {
+      const xref = xrefs[i];
+      tippyHover(xref, undefined, function(instance) {
+        instance.disable();
+        let url = xref.getAttribute('href');
+        let hash = undefined; 
+        if (url.startsWith('#')) {
+          hash = url;
+        } else {
+          try { hash = new URL(url).hash; } catch {}
+        }
+        if (hash) {
+          const id = hash.replace(/^#\/?/, "");
+          const note = window.document.getElementById(id);
+          if (note !== null) {
+            try {
+              const html = processXRef(id, note.cloneNode(true));
+              instance.setContent(html);
+            } finally {
+              instance.enable();
+              instance.show();
+            }
+          } else {
+            // See if we can fetch this
+            fetch(url.split('#')[0])
+            .then(res => res.text())
+            .then(html => {
+              const parser = new DOMParser();
+              const htmlDoc = parser.parseFromString(html, "text/html");
+              const note = htmlDoc.getElementById(id);
+              if (note !== null) {
+                const html = processXRef(id, note);
+                instance.setContent(html);
+              } 
+            }).finally(() => {
+              instance.enable();
+              instance.show();
+            });
+          }
+        } else {
+          // See if we can fetch a full url (with no hash to target)
+          // This is a special case and we should probably do some content thinning / targeting
+          fetch(url)
+          .then(res => res.text())
+          .then(html => {
+            const parser = new DOMParser();
+            const htmlDoc = parser.parseFromString(html, "text/html");
+            const note = htmlDoc.querySelector('main.content');
+            if (note !== null) {
+              // This should only happen for chapter cross references
+              // (since there is no id in the URL)
+              // remove the first header
+              if (note.children.length > 0 && note.children[0].tagName === "HEADER") {
+                note.children[0].remove();
+              }
+              const html = processXRef(null, note);
+              instance.setContent(html);
+            } 
+          }).finally(() => {
+            instance.enable();
+            instance.show();
+          });
+        }
+      }, function(instance) {
+      });
+    }
+        let selectedAnnoteEl;
+        const selectorForAnnotation = ( cell, annotation) => {
+          let cellAttr = 'data-code-cell="' + cell + '"';
+          let lineAttr = 'data-code-annotation="' +  annotation + '"';
+          const selector = 'span[' + cellAttr + '][' + lineAttr + ']';
+          return selector;
+        }
+        const selectCodeLines = (annoteEl) => {
+          const doc = window.document;
+          const targetCell = annoteEl.getAttribute("data-target-cell");
+          const targetAnnotation = annoteEl.getAttribute("data-target-annotation");
+          const annoteSpan = window.document.querySelector(selectorForAnnotation(targetCell, targetAnnotation));
+          const lines = annoteSpan.getAttribute("data-code-lines").split(",");
+          const lineIds = lines.map((line) => {
+            return targetCell + "-" + line;
+          })
+          let top = null;
+          let height = null;
+          let parent = null;
+          if (lineIds.length > 0) {
+              //compute the position of the single el (top and bottom and make a div)
+              const el = window.document.getElementById(lineIds[0]);
+              top = el.offsetTop;
+              height = el.offsetHeight;
+              parent = el.parentElement.parentElement;
+            if (lineIds.length > 1) {
+              const lastEl = window.document.getElementById(lineIds[lineIds.length - 1]);
+              const bottom = lastEl.offsetTop + lastEl.offsetHeight;
+              height = bottom - top;
+            }
+            if (top !== null && height !== null && parent !== null) {
+              // cook up a div (if necessary) and position it 
+              let div = window.document.getElementById("code-annotation-line-highlight");
+              if (div === null) {
+                div = window.document.createElement("div");
+                div.setAttribute("id", "code-annotation-line-highlight");
+                div.style.position = 'absolute';
+                parent.appendChild(div);
+              }
+              div.style.top = top - 2 + "px";
+              div.style.height = height + 4 + "px";
+              div.style.left = 0;
+              let gutterDiv = window.document.getElementById("code-annotation-line-highlight-gutter");
+              if (gutterDiv === null) {
+                gutterDiv = window.document.createElement("div");
+                gutterDiv.setAttribute("id", "code-annotation-line-highlight-gutter");
+                gutterDiv.style.position = 'absolute';
+                const codeCell = window.document.getElementById(targetCell);
+                const gutter = codeCell.querySelector('.code-annotation-gutter');
+                gutter.appendChild(gutterDiv);
+              }
+              gutterDiv.style.top = top - 2 + "px";
+              gutterDiv.style.height = height + 4 + "px";
+            }
+            selectedAnnoteEl = annoteEl;
+          }
+        };
+        const unselectCodeLines = () => {
+          const elementsIds = ["code-annotation-line-highlight", "code-annotation-line-highlight-gutter"];
+          elementsIds.forEach((elId) => {
+            const div = window.document.getElementById(elId);
+            if (div) {
+              div.remove();
+            }
+          });
+          selectedAnnoteEl = undefined;
+        };
+          // Handle positioning of the toggle
+      window.addEventListener(
+        "resize",
+        throttle(() => {
+          elRect = undefined;
+          if (selectedAnnoteEl) {
+            selectCodeLines(selectedAnnoteEl);
+          }
+        }, 10)
+      );
+      function throttle(fn, ms) {
+      let throttle = false;
+      let timer;
+        return (...args) => {
+          if(!throttle) { // first call gets through
+              fn.apply(this, args);
+              throttle = true;
+          } else { // all the others get throttled
+              if(timer) clearTimeout(timer); // cancel #2
+              timer = setTimeout(() => {
+                fn.apply(this, args);
+                timer = throttle = false;
+              }, ms);
+          }
+        };
+      }
+        // Attach click handler to the DT
+        const annoteDls = window.document.querySelectorAll('dt[data-target-cell]');
+        for (const annoteDlNode of annoteDls) {
+          annoteDlNode.addEventListener('click', (event) => {
+            const clickedEl = event.target;
+            if (clickedEl !== selectedAnnoteEl) {
+              unselectCodeLines();
+              const activeEl = window.document.querySelector('dt[data-target-cell].code-annotation-active');
+              if (activeEl) {
+                activeEl.classList.remove('code-annotation-active');
+              }
+              selectCodeLines(clickedEl);
+              clickedEl.classList.add('code-annotation-active');
+            } else {
+              // Unselect the line
+              unselectCodeLines();
+              clickedEl.classList.remove('code-annotation-active');
+            }
+          });
+        }
+    const findCites = (el) => {
+      const parentEl = el.parentElement;
+      if (parentEl) {
+        const cites = parentEl.dataset.cites;
+        if (cites) {
+          return {
+            el,
+            cites: cites.split(' ')
+          };
+        } else {
+          return findCites(el.parentElement)
+        }
+      } else {
+        return undefined;
+      }
+    };
+    var bibliorefs = window.document.querySelectorAll('a[role="doc-biblioref"]');
+    for (var i=0; i<bibliorefs.length; i++) {
+      const ref = bibliorefs[i];
+      const citeInfo = findCites(ref);
+      if (citeInfo) {
+        tippyHover(citeInfo.el, function() {
+          var popup = window.document.createElement('div');
+          citeInfo.cites.forEach(function(cite) {
+            var citeDiv = window.document.createElement('div');
+            citeDiv.classList.add('hanging-indent');
+            citeDiv.classList.add('csl-entry');
+            var biblioDiv = window.document.getElementById('ref-' + cite);
+            if (biblioDiv) {
+              citeDiv.innerHTML = biblioDiv.innerHTML;
+            }
+            popup.appendChild(citeDiv);
+          });
+          return popup.innerHTML;
+        });
+      }
+    }
+  });
+  </script>
+<nav class="page-navigation">
+  <div class="nav-page nav-page-previous">
+  </div>
+  <div class="nav-page nav-page-next">
+      <a href="./chapter-01.html" class="pagination-link" aria-label="১ম অধ্যায় — সংগঠন ও ব্যবস্থাপনা অনুবিভাগের কর্মকান্ডের ভিত্তি ও কর্মপরিধি">
+        <span class="nav-page-text">১ম অধ্যায় — সংগঠন ও ব্যবস্থাপনা অনুবিভাগের কর্মকান্ডের ভিত্তি ও কর্মপরিধি</span> <i class="bi bi-arrow-right-short"></i>
+      </a>
+  </div>
+</nav>
+</div> <!-- /content -->
+
+
+
+
+</body></html>
